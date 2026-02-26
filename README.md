@@ -17,7 +17,7 @@
 
 - 🎯 Full-Stack developer with a focus on **Frontend** architecture & design systems
 - 🤖 Advanced **AI-assisted development** — leveraging **Claude Code** at a high level for rapid, quality-driven workflows
-- 📦 Creator of [**DrivnUI**](https://drivnui.com/) — a custom UI component library for Next.js & React
+- 📦 Creator of [**Drivn**](https://drivnui.com/) — a custom UI component library for Next.js & React
 - 📈 Experienced in **SEO**, analytics implementation & web performance optimization
 
 ---
